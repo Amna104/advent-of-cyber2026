@@ -1,20 +1,10 @@
-# Day 04 - Practical Record
+# Day 04
 
-## Objective
+## What I did
 
-Practice locating application files and reviewing system and application information during an authorized investigation.
+I navigated to the application directory and opened `call-ecto1.sh` in a pager.
 
-## Environment
-
-- Target application directory: `/var/www/ecto1`
-- Reviewed file: `call-ecto1.sh`
-- Pager: `less`
-
-## Practical Steps
-
-### 1. Navigate to the application
-
-Moved to `/var/www/ecto1`, listed the directory contents, and opened `call-ecto1.sh` for review.
+I also checked the host's basic information so I could understand the environment before continuing the investigation.
 
 ```bash
 cd /var/www/ecto1
@@ -22,11 +12,7 @@ ls
 less call-ecto1.sh
 ```
 
-**Finding:** Source review is useful for understanding application behavior and identifying relevant logic or configuration.
-
-### 2. Check the host baseline
-
-Checked the home directory and notes, then identified the hostname and basic operating-system, memory, and disk information.
+After that, I moved to the home directory and checked the notes file, hostname, operating system, memory, and disk usage.
 
 ```bash
 cd ~
@@ -38,49 +24,42 @@ free -h
 df -h
 ```
 
-**Finding:** A quick baseline of host identity and resources provides context for the rest of the investigation.
+## What went wrong
 
-### 3. Correct a navigation error
-
-The directory was initially written as `ectol` instead of `ecto1`.
+I typed the directory name as `ectol` instead of `ecto1`, so my first attempts to enter the application directory did not work.
 
 ```bash
 cd /var/www/ectol
 cd ectol
 ```
 
-Both attempts failed. The directory name was then corrected.
+I fixed the mistake and used the correct directory name:
 
 ```bash
 cd /var/www/ecto1
 ```
 
-**Finding:** Typing and reviewing paths carefully prevents wasted commands and makes unexpected output easier to identify.
+## What I found
 
-## Pager Search Tip
+- The application is in `/var/www/ecto1`.
+- `call-ecto1.sh` is the script I reviewed.
+- Source review helps show how the application works and what logic or configuration may be important.
+- Checking the hostname, distribution, memory, and disk usage gave me a basic picture of the host.
 
-To open a file directly at a matching value or flag pattern:
+## Useful pager tip
+
+I can jump directly to the flag pattern by using:
 
 ```bash
 less +/THM{ call-ecto1.sh
 ```
 
-Use `/` while viewing the file to search again, and press `n` to move to the next match.
+Inside `less`, `/` starts another search and `n` moves to the next result.
 
-## Evidence and Findings
+## What I learned
 
-- The application is located under `/var/www/ecto1`.
-- `call-ecto1.sh` was available for source review.
-- Host identity and resource information were captured as a baseline.
-- A filename/typo issue was identified and corrected.
-
-## Lessons Learned
-
-- Establish host and resource context before investigating deeper.
-- Verify directory names carefully before running navigation commands.
-- Read application source and configuration to understand behavior.
-- Record the command, result, and interpretation instead of only the command itself.
-
-## Redaction and Safety
-
-This record does not include passwords, private keys, or other sensitive values. Any screenshots or command output added later should also be checked for credentials and personal information.
+- Check the path carefully before pressing Enter.
+- A basic host check is useful before starting a deeper investigation.
+- Reading source and configuration can reveal important behavior.
+- It is important to record both successful steps and mistakes.
+- A pager can search for text while the file is open.

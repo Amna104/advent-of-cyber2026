@@ -1,77 +1,49 @@
-# Advent of Cyber 2026
+# My Advent of Cyber 2026 Notes
 
-A practical record of hands-on work completed for TryHackMe's Advent of Cyber 2026.
+This is my personal log for Advent of Cyber 2026.
 
-## Purpose
+I am using this repository to keep a record of what I did in each room, the commands I ran, the problems I faced, and the things I learned.
 
-This repository documents the process, commands, findings, and lessons from each lab rather than repeating the full room instructions. Entries are intended to be clear enough that the work can be reproduced in an authorized lab environment.
+## My Progress
 
-## Record Structure
+| Day | Notes |
+|---|---|
+| Day 04 | [day-04.md](days/day-04.md) |
 
-Each day is stored in a separate Markdown file under [`days/`](days/).
+## How I Organize My Notes
 
-```text
-advent-of-cyber2026/
-|-- readme.md
-`-- days/
-    `-- day-04.md
-```
+I keep each day in a separate file inside [`days/`](days/).
 
-Each practical record should include:
+I usually write:
 
-1. Objective
-2. Environment
-3. Practical steps
-4. Commands used
-5. Evidence and findings
-6. Lessons learned
-7. Redaction and safety notes
+- What the task was about
+- What I tried
+- The commands I used
+- What the result meant
+- Mistakes I made
+- What I learned
 
-## Progress
-
-| Day | Practical Record | Status |
-|---|---|---|
-| 04 | [Day 04 - Practical Record](days/day-04.md) | Complete |
-
-## Writing a New Entry
-
-Copy the structure below for a new day:
+## Day Template
 
 ~~~markdown
-# Day XX - Practical Record
+# Day XX
 
-## Objective
+## What I did
 
-## Environment
+- First step
+- Second step
 
-## Practical Steps
-
-### Step name
-
-Commands:
+## Commands
 
 ```bash
-# commands used
+# commands from the lab
 ```
 
-Finding:
+## What I found
 
-## Evidence and Findings
+## What went wrong
 
-## Lessons Learned
+## What I learned
 
-## Redaction and Safety
+## Useful note
 ~~~
-
-## Documentation Guidelines
-
-- Describe what was done and why it was done.
-- Record enough commands to reproduce the result.
-- Separate confirmed findings from assumptions.
-- Redact secrets, credentials, private keys, tokens, and personal data.
-- Do not publish full sensitive output or original machine identifiers.
-- Use room and task content only in a way permitted for personal learning records.
-
-## Safety
-
-Use these techniques only in authorized training environments or systems you own and are permitted to test.
