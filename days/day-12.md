@@ -51,5 +51,5 @@ Reset the lab to a clean state before every race-condition test. Otherwise, earl
 - Sending parallel requests can expose time-of-check-to-time-of-use flaws.
 - Normal behaviour should be tested before the race test to establish the expected rule.
 - Test state must be reset before concurrent testing.
-- A `409` response can confirm that a rule is being enforced, but it does not prove that a race will occur..
+- A `409` response can confirm that a rule is being enforced, but it does not prove that a race will occur.
 
