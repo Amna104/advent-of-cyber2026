@@ -12,6 +12,7 @@ I am using this repository to keep a record of what I did in each room, the comm
 | Day 05 | [day-05.md](days/day-05.md) |
 | Day 08 | [day-08.md](days/day-08.md) |
 | Day 09 | [day-09.md](days/day-09.md) |
+| Day 12 | [day-12.md](days/day-12.md) |
 
 ## How I Organize My Notes
 
