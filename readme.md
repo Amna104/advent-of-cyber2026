@@ -7,7 +7,6 @@ I am using this repository to keep a record of what I did in each room, the comm
 ## My Progress
 
 | Day | Notes |
-
 |---|---|
 | Day 04 | [day-04.md](days/day-04.md) |
 | Day 05 | [day-05.md](days/day-05.md) |
